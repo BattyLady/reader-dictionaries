@@ -510,6 +510,946 @@
    "size": 962108,
    "full": 2359296,
    "sha256": "2f19a4d43d93fbb5da40c2b2ffc503a4e588970d8e1637e25837d326bd414c1c"
+  },
+  {
+   "id": "en-af",
+   "learn": "en",
+   "home": "af",
+   "words": 7506,
+   "common": 44,
+   "size": 779984,
+   "full": 1908736,
+   "sha256": "b954c4a0c05762b5dabab09e02469e02248f3590342d863325c0ff34dea07a09"
+  },
+  {
+   "id": "en-ar",
+   "learn": "en",
+   "home": "ar",
+   "words": 22361,
+   "common": 84,
+   "size": 2787544,
+   "full": 7061504,
+   "sha256": "780a34d295b603f736b4a9730a92a562393fd6b8198ae7079bfbb2c07aa92a54"
+  },
+  {
+   "id": "en-ast",
+   "learn": "en",
+   "home": "ast",
+   "words": 6133,
+   "common": 41,
+   "size": 648648,
+   "full": 1650688,
+   "sha256": "97c91d24f069b4d9b6e4ef296547281c72592fba55da45140fabe55c6b8691fd"
+  },
+  {
+   "id": "en-az",
+   "learn": "en",
+   "home": "az",
+   "words": 12204,
+   "common": 68,
+   "size": 1369301,
+   "full": 3313664,
+   "sha256": "ae97b3b401cd0cd7d12da230570f92f043588beff95694d8a0034076e311811f"
+  },
+  {
+   "id": "en-ba",
+   "learn": "en",
+   "home": "ba",
+   "words": 3647,
+   "common": 37,
+   "size": 385892,
+   "full": 987136,
+   "sha256": "5f738031a5b60e6b23bdee592ca346154ef9b368c7292bc2b3d39f296b8a709b"
+  },
+  {
+   "id": "en-be",
+   "learn": "en",
+   "home": "be",
+   "words": 15325,
+   "common": 75,
+   "size": 1987102,
+   "full": 5373952,
+   "sha256": "5ec3e4deb8dcc6d8c5f14fd88d330f5a2b563dde71cd36a370e0385d5616ae84"
+  },
+  {
+   "id": "en-bg",
+   "learn": "en",
+   "home": "bg",
+   "words": 33535,
+   "common": 89,
+   "size": 4410292,
+   "full": 11640832,
+   "sha256": "827be603b3aeca3940aaf6aef4f552bac3aea95abd4a50afbb1761741d6a02a2"
+  },
+  {
+   "id": "en-bn",
+   "learn": "en",
+   "home": "bn",
+   "words": 7399,
+   "common": 49,
+   "size": 824069,
+   "full": 2383872,
+   "sha256": "3d59297fd7693673b2718d95427e4412458c276030cd504e017bb142a58664f4"
+  },
+  {
+   "id": "en-bo",
+   "learn": "en",
+   "home": "bo",
+   "words": 2706,
+   "common": 28,
+   "size": 319334,
+   "full": 970752,
+   "sha256": "4b854ba3e36323cdedd0ee2b0d3cc8c3bb99059d2c8a7eec7b7a750cc6dbc1fd"
+  },
+  {
+   "id": "en-br",
+   "learn": "en",
+   "home": "br",
+   "words": 3536,
+   "common": 26,
+   "size": 355450,
+   "full": 876544,
+   "sha256": "ab160bd2f4ef2a75cb1a63faec00e9b950e91f2071f1899a3babdf515b59af5b"
+  },
+  {
+   "id": "en-ca",
+   "learn": "en",
+   "home": "ca",
+   "words": 34262,
+   "common": 86,
+   "size": 3586811,
+   "full": 8900608,
+   "sha256": "1e62822ac3044c6db104318dd16f8b0aa563d9f1b42d5b1b6d2c612c7144b299"
+  },
+  {
+   "id": "en-ckb",
+   "learn": "en",
+   "home": "ckb",
+   "words": 3132,
+   "common": 36,
+   "size": 339938,
+   "full": 892928,
+   "sha256": "906f75e3ac62585408a2a7f9523eb97fac13de0309517760c414c8764801b4f9"
+  },
+  {
+   "id": "en-cs",
+   "learn": "en",
+   "home": "cs",
+   "words": 31534,
+   "common": 86,
+   "size": 3678157,
+   "full": 8921088,
+   "sha256": "b8c0132700f2f1aefa45dd884a88928746b4794bc3751c644e082dbd668c8cd2"
+  },
+  {
+   "id": "en-cy",
+   "learn": "en",
+   "home": "cy",
+   "words": 13123,
+   "common": 61,
+   "size": 1396612,
+   "full": 3366912,
+   "sha256": "0e0ce754f087ed6d5a6482ddba7ea9d82be4fe83c8d960f8c62134060c3985d4"
+  },
+  {
+   "id": "en-da",
+   "learn": "en",
+   "home": "da",
+   "words": 24278,
+   "common": 81,
+   "size": 2668477,
+   "full": 6512640,
+   "sha256": "63a79c1e89d17150541a5c669163da24a7379be30c8a5484459abdf9ea04acff"
+  },
+  {
+   "id": "en-de",
+   "learn": "en",
+   "home": "de",
+   "words": 65002,
+   "common": 92,
+   "size": 8383299,
+   "full": 20738048,
+   "sha256": "813f746f1ff2fc886f333c6c6a4c44ca9172b27e250a3b6f0b66b28a3cc261f7"
+  },
+  {
+   "id": "en-el",
+   "learn": "en",
+   "home": "el",
+   "words": 29919,
+   "common": 84,
+   "size": 3597768,
+   "full": 9580544,
+   "sha256": "e36c224c27ded0fe48d451bcc2bb3f83d882a762cccf9ad1f3ead205ea7ca8ea"
+  },
+  {
+   "id": "en-es",
+   "learn": "en",
+   "home": "es",
+   "words": 60339,
+   "common": 92,
+   "size": 7261818,
+   "full": 18186240,
+   "sha256": "248ed07284e12bf4687f34c08c1b817782d17291974f0547a4a7db5d6b6c6aa8"
+  },
+  {
+   "id": "en-et",
+   "learn": "en",
+   "home": "et",
+   "words": 13344,
+   "common": 66,
+   "size": 1428242,
+   "full": 3457024,
+   "sha256": "01330fb341e556f1fc1d9656679d0eccbf6c3fd5c25a24d78df115c2f7abd5f3"
+  },
+  {
+   "id": "en-eu",
+   "learn": "en",
+   "home": "eu",
+   "words": 6358,
+   "common": 41,
+   "size": 634976,
+   "full": 1548288,
+   "sha256": "9eb2648efc49bab625746c6daee20367c50fe1eb31201e9fcabecfe7097eb9a7"
+  },
+  {
+   "id": "en-fa",
+   "learn": "en",
+   "home": "fa",
+   "words": 13198,
+   "common": 53,
+   "size": 1530135,
+   "full": 3878912,
+   "sha256": "61474d3a160d542ac4df8d625ed952546f935ccca9525dd22561dc5394caa1e1"
+  },
+  {
+   "id": "en-fa-ira",
+   "learn": "en",
+   "home": "fa-ira",
+   "words": 3416,
+   "common": 28,
+   "size": 462247,
+   "full": 1253376,
+   "sha256": "b8e42c4968ab4cb34db55d014fe28992d73b340b89311bd1dfd985e5f31b366f"
+  },
+  {
+   "id": "en-fi",
+   "learn": "en",
+   "home": "fi",
+   "words": 68493,
+   "common": 92,
+   "size": 8740056,
+   "full": 21712896,
+   "sha256": "eab399a2348685cf2a45607cb6cf98da0827c8dd2e866d02905e5c49b74a43ff"
+  },
+  {
+   "id": "en-fo",
+   "learn": "en",
+   "home": "fo",
+   "words": 5763,
+   "common": 40,
+   "size": 601663,
+   "full": 1454080,
+   "sha256": "fb1a88b63cf9f1f3d128fb0c4ea591c7a3bcbd15099cbbd0250d43cc98ec3eed"
+  },
+  {
+   "id": "en-fr",
+   "learn": "en",
+   "home": "fr",
+   "words": 68789,
+   "common": 92,
+   "size": 7522575,
+   "full": 18841600,
+   "sha256": "1419c2e1bf21080b37405d1e59a04e114c7e7bf444305003ff49dfa30a7df6ab"
+  },
+  {
+   "id": "en-fy",
+   "learn": "en",
+   "home": "fy",
+   "words": 2893,
+   "common": 25,
+   "size": 286008,
+   "full": 712704,
+   "sha256": "e1d46aa627fd6bf39bdd0b0978b896a035bd234a6cb97ae2c6b3b51dac34e394"
+  },
+  {
+   "id": "en-ga",
+   "learn": "en",
+   "home": "ga",
+   "words": 21492,
+   "common": 74,
+   "size": 2330929,
+   "full": 5693440,
+   "sha256": "8314ce53be17083aa6502dab822d05f45a7602dccd6545df0b486b2c9926c3fb"
+  },
+  {
+   "id": "en-gd",
+   "learn": "en",
+   "home": "gd",
+   "words": 8488,
+   "common": 60,
+   "size": 870196,
+   "full": 2113536,
+   "sha256": "e46752c85edd5decb94f9dcb39aca55cd0a459601b23da0d194a466f85826cdb"
+  },
+  {
+   "id": "en-gl",
+   "learn": "en",
+   "home": "gl",
+   "words": 19670,
+   "common": 73,
+   "size": 2189854,
+   "full": 5435392,
+   "sha256": "473462a6fdc0b5538213f691d2390ec068e2fc68b1809c627889882c47a95086"
+  },
+  {
+   "id": "en-gu",
+   "learn": "en",
+   "home": "gu",
+   "words": 3029,
+   "common": 22,
+   "size": 330079,
+   "full": 921600,
+   "sha256": "d26841e4df189e1a71c0c7c614598a3109002ebb95f5a7e3b36dfbf1e4f71082"
+  },
+  {
+   "id": "en-gv",
+   "learn": "en",
+   "home": "gv",
+   "words": 4123,
+   "common": 19,
+   "size": 412853,
+   "full": 1028096,
+   "sha256": "8d80b0e42821fc41e8681ca9fb303a72e5425a2dddcd7cdaf26baa8dee4470a0"
+  },
+  {
+   "id": "en-he",
+   "learn": "en",
+   "home": "he",
+   "words": 15834,
+   "common": 77,
+   "size": 1895859,
+   "full": 4861952,
+   "sha256": "abe53127241639e53b66d689e853ff92c95a42240de78774c293fb8273410b95"
+  },
+  {
+   "id": "en-hi",
+   "learn": "en",
+   "home": "hi",
+   "words": 18310,
+   "common": 75,
+   "size": 2221682,
+   "full": 6479872,
+   "sha256": "8a75c60cf80858de7ec73011066fdc2773db22ad071f81dda752fc3460056cdb"
+  },
+  {
+   "id": "en-hu",
+   "learn": "en",
+   "home": "hu",
+   "words": 34314,
+   "common": 87,
+   "size": 4481634,
+   "full": 10940416,
+   "sha256": "ddd2d033003f033cdd9fe5f485b81a5b680109f4ebe0cc2afab86793f662cf08"
+  },
+  {
+   "id": "en-hy",
+   "learn": "en",
+   "home": "hy",
+   "words": 17486,
+   "common": 76,
+   "size": 2005620,
+   "full": 5320704,
+   "sha256": "6c7020f8712b50114b98f0448b73554e578aee03d0f6e2243a430282e0bb7909"
+  },
+  {
+   "id": "en-id",
+   "learn": "en",
+   "home": "id",
+   "words": 15328,
+   "common": 64,
+   "size": 1655244,
+   "full": 4046848,
+   "sha256": "e3a65858c4c29510d82860eb73c586709f9988db45cddaedb298b68a67ed74f2"
+  },
+  {
+   "id": "en-is",
+   "learn": "en",
+   "home": "is",
+   "words": 14684,
+   "common": 67,
+   "size": 1649871,
+   "full": 3977216,
+   "sha256": "0a403520d6a1792d9be36fd5edc96b9a4088a71afe31cc17ff1ca4d15878ddae"
+  },
+  {
+   "id": "en-it",
+   "learn": "en",
+   "home": "it",
+   "words": 49401,
+   "common": 90,
+   "size": 5449382,
+   "full": 13701120,
+   "sha256": "af2db7f6423fe2394eef9db7b452c70366c04e5eb27585b89f02ae6ea38b873c"
+  },
+  {
+   "id": "en-izh",
+   "learn": "en",
+   "home": "izh",
+   "words": 3549,
+   "common": 34,
+   "size": 348291,
+   "full": 868352,
+   "sha256": "e042de25d152bf5d544d24de36c5b9d3422f1f749b82c56109353c0344412747"
+  },
+  {
+   "id": "en-ja",
+   "learn": "en",
+   "home": "ja",
+   "words": 36315,
+   "common": 88,
+   "size": 4540023,
+   "full": 10973184,
+   "sha256": "2c6468263cf6b9293770354298be4b38150534ec7a98c79f20b61c20adf4224e"
+  },
+  {
+   "id": "en-ka",
+   "learn": "en",
+   "home": "ka",
+   "words": 18108,
+   "common": 71,
+   "size": 2333293,
+   "full": 7434240,
+   "sha256": "5e6a507a12a96d504e164284055aa41360b12f11d24e03984e122cedb9e43017"
+  },
+  {
+   "id": "en-kk",
+   "learn": "en",
+   "home": "kk",
+   "words": 10639,
+   "common": 57,
+   "size": 1201957,
+   "full": 3129344,
+   "sha256": "79c8d56dc6051e03f8c66138a5ea6885df0fd2d615b1bd80f8d3440fc6a60724"
+  },
+  {
+   "id": "en-km",
+   "learn": "en",
+   "home": "km",
+   "words": 7342,
+   "common": 61,
+   "size": 853697,
+   "full": 2494464,
+   "sha256": "33ef28513e1460a9e615a3ed3d98a4d1c8e6ac87c34881498aa838f09c1920d2"
+  },
+  {
+   "id": "en-ko",
+   "learn": "en",
+   "home": "ko",
+   "words": 25462,
+   "common": 82,
+   "size": 2951384,
+   "full": 7032832,
+   "sha256": "07c8bbf6183ecd07631f3da7d83bcd28f6e32931bd79d8f1e4700cf130928fc1"
+  },
+  {
+   "id": "en-ku",
+   "learn": "en",
+   "home": "ku",
+   "words": 4723,
+   "common": 40,
+   "size": 536781,
+   "full": 1306624,
+   "sha256": "70fd1a7f83a675d525f071380ed0f4b4fe6c47bc96793d846892832056b81b41"
+  },
+  {
+   "id": "en-ky",
+   "learn": "en",
+   "home": "ky",
+   "words": 6361,
+   "common": 51,
+   "size": 698398,
+   "full": 1806336,
+   "sha256": "c8325914b77a95807c1cfd33a1897bd3618db65d6a59aadc2c19ef6325c8dd83"
+  },
+  {
+   "id": "en-lb",
+   "learn": "en",
+   "home": "lb",
+   "words": 2997,
+   "common": 28,
+   "size": 301285,
+   "full": 733184,
+   "sha256": "703fd458684d541a270a422a2b809d058f82c6cb3c80ae65bc773758cbcbb51c"
+  },
+  {
+   "id": "en-lo",
+   "learn": "en",
+   "home": "lo",
+   "words": 4807,
+   "common": 49,
+   "size": 548648,
+   "full": 1576960,
+   "sha256": "a3b28b0e88ab387baed802cd9a26936b87c28f4859247f842875eca563c4c69c"
+  },
+  {
+   "id": "en-lt",
+   "learn": "en",
+   "home": "lt",
+   "words": 11206,
+   "common": 62,
+   "size": 1182755,
+   "full": 2891776,
+   "sha256": "57552b4cbfafb5fd831cee5655cffacd6df78d854c67147e8a2da815f67bddf0"
+  },
+  {
+   "id": "en-lv",
+   "learn": "en",
+   "home": "lv",
+   "words": 11161,
+   "common": 66,
+   "size": 1191235,
+   "full": 2916352,
+   "sha256": "08290ac26015ba6be66c95ff67c26c7638af6f6f6434d1f05b4253bd91241453"
+  },
+  {
+   "id": "en-mi",
+   "learn": "en",
+   "home": "mi",
+   "words": 15083,
+   "common": 70,
+   "size": 1715175,
+   "full": 4263936,
+   "sha256": "68a03149a479341fbb97239fcc5c582ee51f75df7e88515481071a28d1541f63"
+  },
+  {
+   "id": "en-mk",
+   "learn": "en",
+   "home": "mk",
+   "words": 17031,
+   "common": 74,
+   "size": 2104853,
+   "full": 5513216,
+   "sha256": "d803d367ee8c12c678852281c9cc2956fcb3e4c6b1fb36d7bbed0b5fdf0ec78d"
+  },
+  {
+   "id": "en-ml",
+   "learn": "en",
+   "home": "ml",
+   "words": 5162,
+   "common": 36,
+   "size": 598251,
+   "full": 1761280,
+   "sha256": "49b40a4022c91ba232e0ef6f1c893d580dfb229920ef83771c5c570057862f4e"
+  },
+  {
+   "id": "en-mn",
+   "learn": "en",
+   "home": "mn",
+   "words": 6423,
+   "common": 51,
+   "size": 788215,
+   "full": 2105344,
+   "sha256": "3ac29754a039940fb3e35b8df5110649d66adda112c869aab9e6fd338d60fbce"
+  },
+  {
+   "id": "en-mr",
+   "learn": "en",
+   "home": "mr",
+   "words": 7681,
+   "common": 36,
+   "size": 827579,
+   "full": 2416640,
+   "sha256": "eb1affb299e97cf2adda9995deebdb69bda0d3b97742a962d65cfd87cd8d180a"
+  },
+  {
+   "id": "en-ms",
+   "learn": "en",
+   "home": "ms",
+   "words": 11756,
+   "common": 63,
+   "size": 1276429,
+   "full": 3141632,
+   "sha256": "95cf9d949f5cae60a91f69fae22a0c6e0fec3f9523d1e2c1c1ddd020cc97cadb"
+  },
+  {
+   "id": "en-mt",
+   "learn": "en",
+   "home": "mt",
+   "words": 3967,
+   "common": 36,
+   "size": 400736,
+   "full": 983040,
+   "sha256": "fe7805298e63fc3bfb0d0651201ea417bb54e43d7b2c09f19a4fc18ac29a46c6"
+  },
+  {
+   "id": "en-my",
+   "learn": "en",
+   "home": "my",
+   "words": 5753,
+   "common": 49,
+   "size": 626960,
+   "full": 1851392,
+   "sha256": "9d2d41c560ae50ad7138f2955c4442162dfa6403efecaa2b80ac67f41b152980"
+  },
+  {
+   "id": "en-nl",
+   "learn": "en",
+   "home": "nl",
+   "words": 39000,
+   "common": 88,
+   "size": 4595622,
+   "full": 11341824,
+   "sha256": "96ea07c53ad7cb83c09fac7c144423f61d7b2659b9dc22d3b0ec9370582fdd85"
+  },
+  {
+   "id": "en-nn",
+   "learn": "en",
+   "home": "nn",
+   "words": 12119,
+   "common": 48,
+   "size": 1251380,
+   "full": 3063808,
+   "sha256": "257edfd7be7da2f5755c971d56c58739d965149e8e66744701d5bfbdf0fbdf22"
+  },
+  {
+   "id": "en-no",
+   "learn": "en",
+   "home": "no",
+   "words": 23025,
+   "common": 81,
+   "size": 2518975,
+   "full": 6131712,
+   "sha256": "be0de63443c428d32028e05adc2c4308b43f5dd9cb74ddf4a3824033f136855f"
+  },
+  {
+   "id": "en-nrf",
+   "learn": "en",
+   "home": "nrf",
+   "words": 4505,
+   "common": 35,
+   "size": 454114,
+   "full": 1126400,
+   "sha256": "9e47180169b992067a1f4df134b5fe0b0a183bad06ec2aa9cf3bd07dab18899b"
+  },
+  {
+   "id": "en-nv",
+   "learn": "en",
+   "home": "nv",
+   "words": 3897,
+   "common": 27,
+   "size": 396667,
+   "full": 1007616,
+   "sha256": "74f351980f00b0ed5651ce3f9038fdddda4ff011c61a95b700867658c1529d83"
+  },
+  {
+   "id": "en-oc",
+   "learn": "en",
+   "home": "oc",
+   "words": 6488,
+   "common": 50,
+   "size": 679815,
+   "full": 1679360,
+   "sha256": "9f135d26faee38febad6d1e35c7e4ef5566e10573b2d8e9bb69aae4d2617216b"
+  },
+  {
+   "id": "en-ota",
+   "learn": "en",
+   "home": "ota",
+   "words": 7279,
+   "common": 45,
+   "size": 653089,
+   "full": 1654784,
+   "sha256": "e0133b85e40fe835272944f41204b2196f181e8c74827928b7d7860dbc203c80"
+  },
+  {
+   "id": "en-pa",
+   "learn": "en",
+   "home": "pa",
+   "words": 2935,
+   "common": 20,
+   "size": 329845,
+   "full": 897024,
+   "sha256": "06c49c935bd0cf9f2e57d34ac42bced27edc7e9ebde81298e27dfd9d08df52f9"
+  },
+  {
+   "id": "en-pdt",
+   "learn": "en",
+   "home": "pdt",
+   "words": 3697,
+   "common": 32,
+   "size": 311076,
+   "full": 749568,
+   "sha256": "0d7bbb433ddc888bf6677ec9615f080d1a850b0b06197247ac2685a14d608e30"
+  },
+  {
+   "id": "en-pl",
+   "learn": "en",
+   "home": "pl",
+   "words": 63911,
+   "common": 90,
+   "size": 7402692,
+   "full": 18292736,
+   "sha256": "a95e4a9cb719866a66eb266835202e21da97d1aa139ad6f51b95fe66cb3ffb9e"
+  },
+  {
+   "id": "en-ps",
+   "learn": "en",
+   "home": "ps",
+   "words": 2986,
+   "common": 35,
+   "size": 337112,
+   "full": 860160,
+   "sha256": "c443aa5ea1dbf19d29f36e8d99d8d19f8e525425fc6db049dfc8d585eaa62260"
+  },
+  {
+   "id": "en-pt",
+   "learn": "en",
+   "home": "pt",
+   "words": 51626,
+   "common": 91,
+   "size": 5767657,
+   "full": 14467072,
+   "sha256": "102cac7b14b9e75d71fcff1b26e36adfff1c4a2ce5bef1e806f7c8c2617a75da"
+  },
+  {
+   "id": "en-ro",
+   "learn": "en",
+   "home": "ro",
+   "words": 26279,
+   "common": 81,
+   "size": 2937689,
+   "full": 7311360,
+   "sha256": "71c25ecdfbf15fd6e4e2f8ffb632ecd04eb32bc391e795d184511546361b027e"
+  },
+  {
+   "id": "en-scn",
+   "learn": "en",
+   "home": "scn",
+   "words": 3337,
+   "common": 29,
+   "size": 390499,
+   "full": 983040,
+   "sha256": "a7f5644c69fb4407e53aef239e2e0a75a237a1d552578f1df193db1b37b26de5"
+  },
+  {
+   "id": "en-sh",
+   "learn": "en",
+   "home": "sh",
+   "words": 17600,
+   "common": 76,
+   "size": 2978915,
+   "full": 7540736,
+   "sha256": "5dd1f310fa7da7c278c3e1533a9553d6f3a2e9407458111970a62bfd1fed2608"
+  },
+  {
+   "id": "en-sk",
+   "learn": "en",
+   "home": "sk",
+   "words": 14248,
+   "common": 72,
+   "size": 1594271,
+   "full": 3878912,
+   "sha256": "f143b514391438b35d664bd6d762bac1a33e33dc2dbad8a3005e9e5ed7cf1802"
+  },
+  {
+   "id": "en-sl",
+   "learn": "en",
+   "home": "sl",
+   "words": 11077,
+   "common": 68,
+   "size": 1186417,
+   "full": 2883584,
+   "sha256": "c52c7fd1eff65c2c8af50ea55e3f3a5d396dac3cafe1667df288fbcf93fca1bb"
+  },
+  {
+   "id": "en-sq",
+   "learn": "en",
+   "home": "sq",
+   "words": 8634,
+   "common": 63,
+   "size": 914258,
+   "full": 2228224,
+   "sha256": "aaf18a7025cf7a2423cf9b8c306ff09e5290426d3e1a485c2cb7dd23613041bd"
+  },
+  {
+   "id": "en-sv",
+   "learn": "en",
+   "home": "sv",
+   "words": 40199,
+   "common": 89,
+   "size": 4570614,
+   "full": 11145216,
+   "sha256": "b7f4556ff63e006d2a4c16e3300c4f4166c7b8b348e240f6f66c39608dcd62b1"
+  },
+  {
+   "id": "en-sw",
+   "learn": "en",
+   "home": "sw",
+   "words": 6214,
+   "common": 47,
+   "size": 625620,
+   "full": 1531904,
+   "sha256": "bef92c0ed2ce9852b5af96bfb3c4305067e1be6b7df99621c4b8452178d149d9"
+  },
+  {
+   "id": "en-ta",
+   "learn": "en",
+   "home": "ta",
+   "words": 6436,
+   "common": 39,
+   "size": 776851,
+   "full": 2367488,
+   "sha256": "a3201f9ec1c30545f58c9f23b7b4f573a5927c9ab9f427c5936403e2a69e8364"
+  },
+  {
+   "id": "en-te",
+   "learn": "en",
+   "home": "te",
+   "words": 5402,
+   "common": 43,
+   "size": 631070,
+   "full": 1835008,
+   "sha256": "0111afd5be2740cc02ff8b328c34b1c167d9372f76a93179e122f9c2a71075af"
+  },
+  {
+   "id": "en-tg",
+   "learn": "en",
+   "home": "tg",
+   "words": 6455,
+   "common": 52,
+   "size": 763858,
+   "full": 2015232,
+   "sha256": "020ed7ba8414824654d9d917e185a63703b4d7b27bbe87ba2c45b04c0ec30fd0"
+  },
+  {
+   "id": "en-th",
+   "learn": "en",
+   "home": "th",
+   "words": 13131,
+   "common": 69,
+   "size": 1575704,
+   "full": 4538368,
+   "sha256": "889239146203c8a24d9c7f7b1ec57f42694216501bbb42f099012738fa60b57b"
+  },
+  {
+   "id": "en-tk",
+   "learn": "en",
+   "home": "tk",
+   "words": 4278,
+   "common": 43,
+   "size": 427626,
+   "full": 1040384,
+   "sha256": "3772f330ac89470458670777dcd4a549d2fcbc34b89ac519972bc87d20831f65"
+  },
+  {
+   "id": "en-tl",
+   "learn": "en",
+   "home": "tl",
+   "words": 11508,
+   "common": 56,
+   "size": 1220407,
+   "full": 3002368,
+   "sha256": "ff81d23828e9b8b8a93d4e644e6f7a87ed2a6fdf0dd7261dd5ee6d289fa1815b"
+  },
+  {
+   "id": "en-tr",
+   "learn": "en",
+   "home": "tr",
+   "words": 26217,
+   "common": 80,
+   "size": 3017129,
+   "full": 7286784,
+   "sha256": "4147de4476fdcae40f43c84b607f410843c9dde8898739235808280434bf7c92"
+  },
+  {
+   "id": "en-tt",
+   "learn": "en",
+   "home": "tt",
+   "words": 3455,
+   "common": 33,
+   "size": 360316,
+   "full": 925696,
+   "sha256": "0ac11274a3180b8a7680b30839b08bb8aca6c3da1132d11975cb53bbdcba05e3"
+  },
+  {
+   "id": "en-ug",
+   "learn": "en",
+   "home": "ug",
+   "words": 4535,
+   "common": 41,
+   "size": 482981,
+   "full": 1261568,
+   "sha256": "3fb96412b17ded97ff0d440ecc5d6380949edc4cc6af5e0f7e670168b27ccae0"
+  },
+  {
+   "id": "en-uk",
+   "learn": "en",
+   "home": "uk",
+   "words": 25190,
+   "common": 84,
+   "size": 3336297,
+   "full": 9023488,
+   "sha256": "38aa2e91c4b485afb700eb8a3968ca88d10244019bd425471b8da9147509733b"
+  },
+  {
+   "id": "en-ur",
+   "learn": "en",
+   "home": "ur",
+   "words": 7563,
+   "common": 57,
+   "size": 893891,
+   "full": 2236416,
+   "sha256": "9c83775e45e3dbd46f5cf04f28cffc627fd1c48606a0078c0dd35d5e613f2aca"
+  },
+  {
+   "id": "en-uz",
+   "learn": "en",
+   "home": "uz",
+   "words": 7001,
+   "common": 52,
+   "size": 751764,
+   "full": 1814528,
+   "sha256": "1b552d4f726561923cc92d98fe7d93064fed169b507a257a713b41db0acd424b"
+  },
+  {
+   "id": "en-vi",
+   "learn": "en",
+   "home": "vi",
+   "words": 16258,
+   "common": 74,
+   "size": 1837929,
+   "full": 4530176,
+   "sha256": "b48d6bc9169d29f8bb786698068087c69ca59ebe9eada4f9700fb2d8cadc6c27"
+  },
+  {
+   "id": "en-yi",
+   "learn": "en",
+   "home": "yi",
+   "words": 6623,
+   "common": 54,
+   "size": 729531,
+   "full": 1961984,
+   "sha256": "f3b51c98a5f2099ad2833374bb92f91f6223ca5c6c158068ce0d9c7d81842f3f"
+  },
+  {
+   "id": "en-yue",
+   "learn": "en",
+   "home": "yue",
+   "words": 9333,
+   "common": 44,
+   "size": 1072338,
+   "full": 2588672,
+   "sha256": "efb9bfa1e14bf87d4cf19f9f4af4de136661d8b6efddf8d6efcf3402d1210380"
+  },
+  {
+   "id": "en-zh",
+   "learn": "en",
+   "home": "zh",
+   "words": 48346,
+   "common": 89,
+   "size": 6790768,
+   "full": 15990784,
+   "sha256": "77feaa6a9a9d3103f72aff2b40b3a20dd10a85ca1683a017c917942c9a526650"
   }
  ]
 }
